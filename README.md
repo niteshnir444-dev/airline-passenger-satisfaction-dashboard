@@ -270,7 +270,7 @@ Airline_Passenger_Analytics/
 How to Run
 Run the Streamlit Dashboard
 streamlit run app.py
-Then open your browser at http://localhost:8502/
+Then open your browser at https://airline-passenger-satisfaction-dashboard-gf4phjmt2zuukr9xfjzus.streamlit.app/
 
 Run the Jupyter Notebook
 jupyter notebook airline_passenger_analysis.ipynb
